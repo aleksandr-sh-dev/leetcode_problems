@@ -7,9 +7,9 @@ This repository contains implementations, algorithms and data structures practic
 | Difficulty | Unique Problems Solved | Total Solution Files |
 | :--- | :---: | :---: |
 | 🟢 Easy | 56 | 63 |
-| 🟡 Medium | 61 | 63 |
+| 🟡 Medium | 62 | 64 |
 | 🔴 Hard | 1 | 1 |
-| **Total** | **118** | **127** |
+| **Total** | **119** | **128** |
 
 ---
 
@@ -127,6 +127,7 @@ This repository contains implementations, algorithms and data structures practic
 | 867 | [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) | 🟢 Easy | [C](./c/easy/867_transpose_matrix.c) |
 | 875 | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | 🟡 Medium | [C](./c/medium/875_koko_eating_bananas.c) |
 | 876 | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | 🟢 Easy | [C](./c/easy/876_middle_of_the_linked_list.c) |
+| 881 | [Boats to Save People](https://leetcode.com/problems/boats-to-save-people/) | 🟡 Medium | [C++](./cpp/medium/881_boats_to_save_people.cpp) |
 | 901 | [Online Stock Span](https://leetcode.com/problems/online-stock-span/) | 🟡 Medium | [C](./c/medium/901_online_stock_span.c) |
 | 912 | [Sort an Array](https://leetcode.com/problems/sort-an-array/) | 🟡 Medium | [C](./c/medium/912_sort_an_array.c) |
 | 981 | [Time Based Key-Value Store](https://leetcode.com/problems/time-based-key-value-store/) | 🟡 Medium | [C](./c/medium/981_time_based_key_value_store.c) |
